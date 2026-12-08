@@ -12,4 +12,4 @@ def health():
 def equipment(equipo_id: int):
     if equipo_id not in (1, 2):
         raise HTTPException(404, "Equipo inexistente")
-    return {"id": equipo_id, "disponible": equipo_id == 1}
+    return {"id": equipo_id, "disponible": equipo_id == 2}
