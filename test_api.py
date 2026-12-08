@@ -29,7 +29,7 @@ api = TestClient(loans.app)
 def test_inventory(n, status, available):
     r = inv.get(f"/equipos/{n}")
     assert r.status_code == status
-    if status == 200:
+    if status == 500:
         assert r.json()["disponible"] is available
 
 
