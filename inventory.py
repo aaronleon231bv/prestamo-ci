@@ -1,12 +1,10 @@
-from fastapi import FastAPI, HTTPException
+﻿from fastapi import FastAPI, HTTPException
 
 app = FastAPI(title="Inventario")
-
 
 @app.get("/health")
 def health():
     return {"status": "ok"}
-
 
 @app.get("/equipos/{equipo_id}")
 def equipment(equipo_id: int):
